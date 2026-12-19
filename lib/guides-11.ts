@@ -136,7 +136,7 @@ export const guides11: Guide[] = [
       },
     ],
     related: ["parental-leave-2026", "pregnancy-support", "birth-benefits-2026"],
-    cta: { href: "/calc/parental-leave", label: "이어지는 육아휴직급여 계산하기" },
+    cta: { href: "/calc/maternity-leave", label: "출산휴가 날짜·급여 계산하기" },
   },
   {
     slug: "daycare-vs-kindergarten",

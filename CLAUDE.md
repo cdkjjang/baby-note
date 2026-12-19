@@ -8,7 +8,7 @@
 
 - Next.js 16.2.10 (App Router) + TypeScript + Tailwind CSS 4. DB·로그인·결제 없음, 전부 정적.
 - 개발 서버: 워크스페이스 `.claude/launch.json`의 `baby-note-dev` (포트 3800, preview_start 사용)
-- 빌드: `npm run build` / 테스트: `npm test` (vitest 66개)
+- 빌드: `npm run build` / 테스트: `npm test` (vitest 79개)
 - Node는 포터블: 명령 앞에 `$env:Path = "E:\클로드\tools\node;$env:Path"` 필요 (매 명령)
 - 배포: `git push origin main` (Vercel 자동 배포)만 사용. 절차는 `DEPLOY.md`
 - 도메인: baby.lifebanjang.com (허브 lifebanjang-hub의 `lib/notes.ts`에 등록 필요)
@@ -22,6 +22,7 @@
   - `lib/benefits.ts` 출산·육아 현금 지원 합산 — 첫만남이용권·부모급여·아동수당
   - `lib/vaccine.ts` 국가예방접종(NIP) 표준일정 — 생년월일 → 접종일 계산
   - `lib/work-reduction.ts` 육아기 근로시간 단축급여
+  - `lib/maternity-leave.ts` 출산전후휴가 (2026-12-19, `/calc/maternity-leave`) — 근로기준법 제74조(90·미숙아 100·다태아 120일, 출산 후 45·60일 이상, 최초 60·75일 유급), 고용보험법 제75·76조(끝난 날부터 12개월 내 신청, 우선지원 대상기업이 아니면 나머지 30·40·45일분만 고용보험). 상한은 **출산전후휴가 급여등 상한액 고시(제2026-78호, 2026-12-31까지 효력)** 660만 / 7,333,330원 / 880만 — **1월에 새 고시를 확인해 `LEAVE_RULES.cap`·리터럴 테스트·페이지 해설을 함께**. 출산일 당일을 출산 후 일수에서 빼는 보수적 계산(출산 전 최대 44·54·59일). 하한액·유산사산휴가·분할 사용은 계산하지 않음
 - 가이드 글 **20편**: `lib/guides-1.ts`(지원금·육아휴직 2)·`guides-2.ts`(제도·실무 6)·
   `guides-3~9.ts`·`guides-11.ts`(휴가·보육·접종 4)·`guides-12.ts`(2026-10 신규 1 — 아빠의 임신 중
   육아휴직, 남녀고용평등법 제19조① 2026.9.18 시행), `lib/guides.ts`(집계)

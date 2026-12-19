@@ -33,6 +33,12 @@ const TOOLS = [
     desc: "휴직 대신 짧게 일할 때 받는 단축급여 계산",
     badge: "단축근무",
   },
+  {
+    href: "/calc/maternity-leave",
+    title: "출산휴가 계산기",
+    desc: "예정일로 출산전후휴가 시작·종료일과 휴가 기간 급여",
+    badge: "출산휴가",
+  },
 ];
 
 export const metadata: Metadata = {

@@ -27,6 +27,7 @@ const LLMS_TXT = `# ${SITE_NAME}
 - [출산·육아 지원금](${SITE_URL}/calc/benefits)
 - [예방접종 일정](${SITE_URL}/calc/vaccine)
 - [근로시간 단축급여](${SITE_URL}/calc/work-reduction)
+- [출산휴가 계산](${SITE_URL}/calc/maternity-leave)
 
 ## 가이드 (${guides.length}편, 최근 갱신 순)
 ${GUIDE_LINES}

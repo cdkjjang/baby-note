@@ -7,6 +7,7 @@ const TOOL_LINKS = [
   { href: "/calc/benefits", label: "출산·육아 지원금 계산기" },
   { href: "/calc/vaccine", label: "예방접종 일정 계산기" },
   { href: "/calc/work-reduction", label: "육아기 근로시간 단축급여" },
+  { href: "/calc/maternity-leave", label: "출산휴가 계산기" },
   { href: "/guide", label: "육아 가이드" },
 ];
 

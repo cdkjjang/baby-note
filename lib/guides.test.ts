@@ -123,6 +123,7 @@ describe("가이드 데이터", () => {
       "/calc/parental-leave",
       "/calc/vaccine",
       "/calc/work-reduction",
+      "/calc/maternity-leave",
     ]);
     const bad = guides
       .filter((g) => g.cta && !calcs.has(g.cta.href))

@@ -81,6 +81,26 @@ export const RELATED_TOOLS: Record<string, RelatedTool[]> = {
       href: "https://gyeongjosa.lifebanjang.com/doljanchi/gift",
     },
   ],
+  "/calc/maternity-leave": [
+    {
+      question: "복귀하면 실수령액은 얼마인가요",
+      note: "급여노트",
+      tool: "연봉 실수령액 계산기",
+      href: "https://salary.lifebanjang.com/calc/salary",
+    },
+    {
+      question: "출산휴가를 써도 연차는 그대로 생기나요",
+      note: "급여노트",
+      tool: "연차 계산기",
+      href: "https://salary.lifebanjang.com/calc/annual-leave",
+    },
+    {
+      question: "돌잔치 축하금은 얼마가 적당한가요",
+      note: "경조사노트",
+      tool: "돌잔치 축하금 계산기",
+      href: "https://gyeongjosa.lifebanjang.com/doljanchi/gift",
+    },
+  ],
   "/calc/work-reduction": [
     {
       question: "단축하면 실수령액이 얼마가 되나요",

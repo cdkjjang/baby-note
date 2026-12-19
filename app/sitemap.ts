@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/calc/benefits`, lastModified: "2026-10-11", changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/calc/vaccine`, lastModified: CALC_UPDATED, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/calc/work-reduction`, lastModified: CALC_UPDATED, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/calc/maternity-leave`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/guide`, lastModified: CONTENT_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/about`, lastModified: STATIC_UPDATED, changeFrequency: "yearly", priority: 0.3 },
     { url: `${SITE_URL}/editorial`, lastModified: "2026-10-11", changeFrequency: "yearly", priority: 0.4 },
