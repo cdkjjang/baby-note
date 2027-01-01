@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 const faq = [
   {
-    q: "2026년 육아휴직급여는 얼마인가요?",
+    q: "2027년 육아휴직급여는 얼마인가요?",
     a: "1~3개월은 통상임금 100%(상한 250만원), 4~6개월은 100%(상한 200만원), 7개월부터는 80%(상한 160만원)이며 월 하한은 70만원입니다. 2025년 개편으로 사후지급금이 폐지되어 전액을 매달 받습니다.",
   },
   {
@@ -62,7 +62,7 @@ export default function ParentalLeavePage() {
       />
       <h1 className="mb-2 text-2xl font-extrabold">육아휴직급여 계산기</h1>
       <p className="mb-6 text-muted">
-        월 통상임금과 휴직 개월 수를 넣으면 2026년 기준으로 개월 구간별 급여와
+        월 통상임금과 휴직 개월 수를 넣으면 2027년 기준으로 개월 구간별 급여와
         총액을 계산합니다. 부모가 함께 쓰는 6+6 제도도 선택할 수 있습니다.
       </p>
       <ParentalLeaveCalculator />
@@ -104,7 +104,7 @@ export default function ParentalLeavePage() {
       </section>
 
       <CalcNotes
-        updated="2026-10-11"
+        updated="2027-01-01"
         basis={[
           {
             law: "고용보험법 제70조·시행령 제95조 (육아휴직 급여)",

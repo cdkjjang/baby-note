@@ -92,7 +92,7 @@ export default function WorkReductionCalculator() {
           </dl>
 
           <p className="mt-4 border-t border-border-soft pt-4 text-sm leading-relaxed text-muted">
-            2026년 기준 최초 주 10시간 단축분은 통상임금 100%(상한 250만원), 나머지
+            2027년 기준 최초 주 10시간 단축분은 통상임금 100%(상한 250만원), 나머지
             단축분은 80%(상한 160만원)를 단축시간 비율로 적용합니다. 급여를 받으며
             줄인 시간만큼 보전받는 제도입니다. 실제 지급은 고용센터 심사 기준을
             따릅니다.

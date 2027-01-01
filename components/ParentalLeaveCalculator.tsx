@@ -112,7 +112,7 @@ export default function ParentalLeaveCalculator() {
           </div>
 
           <p className="mt-4 border-t border-border-soft pt-4 text-sm leading-relaxed text-muted">
-            2026년 기준 1~3개월 통상임금 100%(상한 250만), 4~6개월 100%(상한 200만),
+            2027년 기준 1~3개월 통상임금 100%(상한 250만), 4~6개월 100%(상한 200만),
             7개월부터 80%(상한 160만)를 적용하며 월 하한은 70만원입니다. 6+6
             부모육아휴직제는 생후 18개월 내 부모가 함께 쓸 때 첫 6개월 상한이
             250·250·300·350·400·450만원입니다. 실제 지급은 고용센터 심사 기준을 따릅니다.
