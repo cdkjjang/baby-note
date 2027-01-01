@@ -125,7 +125,7 @@ export default function MaternityLeaveCalculator() {
           )}
 
           <p className="mt-4 border-t border-border-soft pt-4 text-sm leading-relaxed text-muted">
-            2026년 상한액 고시 기준이며, 하루 통상임금은 월 통상임금을 30으로 나눠 어림했습니다.
+            2027년 상한액 고시 기준이며, 하루 통상임금은 월 통상임금을 30으로 나눠 어림했습니다.
             실제 출산일이 예정일과 다르면 출산 후 일수가 달라지고, 급여는 고용센터 심사로
             확정됩니다.
           </p>

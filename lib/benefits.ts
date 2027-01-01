@@ -101,8 +101,8 @@ export interface BenefitBreakdown {
   grandTotal: number; // 아동수당이 끝날 때까지 현금성 지원 총액
 }
 
-/** 계산기의 기본 출생 연도 — 화면이 "2026년 기준"이다. */
-export const DEFAULT_BIRTH_YEAR = 2026;
+/** 계산기의 기본 출생 연도 — 화면이 "2027년 기준"이다. */
+export const DEFAULT_BIRTH_YEAR = 2027;
 
 /**
  * 출산·육아 현금성 지원금 합산.

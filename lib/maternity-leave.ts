@@ -6,8 +6,9 @@
 //  - 고용보험법 제75조: 휴가가 끝난 날 이후 12개월 이내 신청
 //  - 고용보험법 제76조 제1항 제1호: 우선지원 대상기업이 아니면 60일(75일)을 넘는 일수만
 //    (30일, 미숙아 40일, 다태아 45일 한도) 고용보험이 지급
-//  - 출산전후휴가 급여등 상한액 고시(고용노동부고시 제2026-78호, 2026-11-27 시행, 2026-12-31까지 효력)
-//    90일 660만원 / 미숙아 100일 7,333,330원 / 다태아 120일 880만원, 기간이 짧으면 일수로 계산
+//  - 출산전후휴가 급여등 상한액 고시(고용노동부고시 제2026-118호, 2027-01-01 시행, 2027-12-31까지 효력)
+//    90일 675만원 / 미숙아 100일 750만원 / 다태아 120일 900만원, 기간이 짧으면 일수로 계산
+//    적용례: 시행 당시 지급기간 중이면 2027-01-01 이후분부터 새 상한으로 일할 계산 (원문 확인 2027-01-01)
 //
 // [매년 갱신] 상한액 고시는 유효기간이 연말까지다. 새 고시가 나오면 LEAVE_RULES의 cap과
 //   리터럴 고정 테스트, 계산기 페이지 해설을 함께 고칠 것.
@@ -24,14 +25,14 @@ export const LEAVE_RULES: Record<
   BirthType,
   { label: string; totalDays: number; postMinDays: number; employerPaidDays: number; cap: number }
 > = {
-  single: { label: "한 명 출산", totalDays: 90, postMinDays: 45, employerPaidDays: 60, cap: 6_600_000 },
-  preterm: { label: "미숙아 출산", totalDays: 100, postMinDays: 45, employerPaidDays: 60, cap: 7_333_330 },
-  multiple: { label: "쌍둥이 이상", totalDays: 120, postMinDays: 60, employerPaidDays: 75, cap: 8_800_000 },
+  single: { label: "한 명 출산", totalDays: 90, postMinDays: 45, employerPaidDays: 60, cap: 6_750_000 },
+  preterm: { label: "미숙아 출산", totalDays: 100, postMinDays: 45, employerPaidDays: 60, cap: 7_500_000 },
+  multiple: { label: "쌍둥이 이상", totalDays: 120, postMinDays: 60, employerPaidDays: 75, cap: 9_000_000 },
 };
 
 /** 고시 기준일 표기용 */
-export const CAP_NOTICE = "고용노동부고시 제2026-78호";
-export const CAP_VALID_UNTIL = "2026-12-31";
+export const CAP_NOTICE = "고용노동부고시 제2026-118호";
+export const CAP_VALID_UNTIL = "2027-12-31";
 
 const DAY = 86_400_000;
 const addDays = (d: Date, n: number) => new Date(d.getTime() + n * DAY);

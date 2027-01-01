@@ -32,7 +32,7 @@ export default function BenefitsCalculator() {
         onChange={setOrder}
       />
 
-      <ResultCard title="2026년생이 만 13세까지 받는 현금성 지원 합계">
+      <ResultCard title="2027년생이 만 13세까지 받는 현금성 지원 합계">
         <p className="text-3xl font-extrabold text-accent-strong">
           총 {formatWon(b.grandTotal)}
         </p>
